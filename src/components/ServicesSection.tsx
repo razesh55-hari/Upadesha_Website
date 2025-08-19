@@ -4,27 +4,27 @@ import { Calendar, User, Briefcase, Heart, Activity, CircleDot } from 'lucide-re
 const ServicesSection = () => {
   const services = [
     {
-      title: "Numerology Consultation",
+      title: "Advance Numerology Consultation",
       description: "Discover your life path and personal year numbers to understand your journey.",
       icon: <CircleDot className="w-10 h-10 text-indigo-600" />,
     },
     {
-      title: "Name Correction",
+      title: "Answers to All Question Through Astrology",
       description: "Align your name's vibration with your destiny for improved life outcomes.",
       icon: <User className="w-10 h-10 text-indigo-600" />,
     },
     {
-      title: "Career & Wealth Guidance",
+      title: "Complete Golden Aura Scanning",
       description: "Unlock your financial potential and find the career path meant for you.",
       icon: <Briefcase className="w-10 h-10 text-indigo-600" />,
     },
     {
-      title: "Relationship Alignment",
+      title: "Complete Advance Crystal Healing",
       description: "Harmonize your relationships through numerical compatibility assessment.",
       icon: <Heart className="w-10 h-10 text-indigo-600" />,
     },
     {
-      title: "Health Remedies",
+      title: "It will be updated Soon",
       description: "Discover numerical solutions to improve your physical and mental wellbeing.",
       icon: <Activity className="w-10 h-10 text-indigo-600" />,
     },
@@ -33,6 +33,36 @@ const ServicesSection = () => {
       description: "Custom sacred geometry to amplify your intentions and manifestations.",
       icon: <Calendar className="w-10 h-10 text-indigo-600" />,
     },
+    {
+      title: "New-Born Baby Name",
+      description: "Custom sacred geometry to amplify your intentions and manifestations.",
+      icon: <Calendar className="w-10 h-10 text-indigo-600" />,
+    },
+    {
+      title: "Powerful Business Name",
+      description: "Custom sacred geometry to amplify your intentions and manifestations.",
+      icon: <Calendar className="w-10 h-10 text-indigo-600" />,
+    },
+    {
+      title: "Advance Vaastu with Powerful Remedies",
+      description: "Custom sacred geometry to amplify your intentions and manifestations.",
+      icon: <Calendar className="w-10 h-10 text-indigo-600" />,
+    },
+    {
+      title: "Advance Residencial Vaastu",
+      description: "Custom sacred geometry to amplify your intentions and manifestations.",
+      icon: <Calendar className="w-10 h-10 text-indigo-600" />,
+    },
+    {
+      title: "Advance Industrial Vaastu",
+      description: "Custom sacred geometry to amplify your intentions and manifestations.",
+      icon: <Calendar className="w-10 h-10 text-indigo-600" />,
+    },
+    {
+      title: "Advance Vaastu Remedies",
+      description: "Custom sacred geometry to amplify your intentions and manifestations.",
+      icon: <Calendar className="w-10 h-10 text-indigo-600" />,
+    }
   ];
 
   return (

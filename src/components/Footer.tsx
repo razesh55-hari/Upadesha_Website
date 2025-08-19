@@ -50,13 +50,13 @@ const Footer = () => {
             <div className="space-y-3 text-blue-200">
               <p>📞 Call: +91 9593537711</p>
               <p>📧 Email: care@upadesha.co.in</p>
-              <p>📍 Address: Newtown, Kolkata, West Bengal – 700156</p>
+              <p>📍 Address: Newtown,Kolkata,West Bengal – 700102</p>
             </div>
           </div>
         </div>
         
         <div className="pt-8 border-t border-blue-800 text-center text-blue-300 text-sm">
-          <p>&copy; {new Date().getFullYear()} UPADESHA by Raajeshh A Keshri. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} UPADESHA by Razesh Keshari. All rights reserved.</p>
         </div>
       </div>
     </footer>

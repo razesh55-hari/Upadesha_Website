@@ -56,17 +56,17 @@ const HeroSection = () => {
           </div>
           
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight text-white drop-shadow-2xl">
-            Discover everything yourself with Upadesha
+            Discover Yourself With Upadesha
           </h1>
           
           <p className="text-lg md:text-xl text-blue-100 mb-6 drop-shadow-lg">
-            UPADESHA by Raajeshh A Keshri is your gateway to powerful 180° life 
-            transformation through the science of numerology.
+            UPADESHA by Razesh Keshari is your Gateway to Powerful 180° Life 
+            Transformation through the science of Astro-Numerology,Aura Checking,Astrology,Chakra Healing and Vaastu Exeprtise
           </p>
           
           <p className="text-base md:text-lg text-cyan-100 mb-8 max-w-2xl mx-auto drop-shadow-lg">
-            We decode your unique numbers to unlock hidden potential, clear blockages, 
-            and attract abundance in health, wealth, and relationships. Real change 
+            We decode your Aura and all Possible Energies,unique numbers to unlock hidden potential,clear blockages, 
+            and attract abundance in health, wealth, and relationships.Real change 
             starts here — experience clarity, purpose, and unstoppable growth with 
             Upadesha today.
           </p>

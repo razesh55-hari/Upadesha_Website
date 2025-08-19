@@ -28,6 +28,30 @@ const TestimonialsSection = () => {
       rating: 5,
       text: "After struggling with health issues for years, the remedies suggested by Raajeshh made a noticeable difference. I'm sleeping better and my energy levels have increased.",
     },
+    {
+      name: "Vikram Mehta",
+      location: "Mumbai",
+      rating: 5,
+      text: "The numerology consultation with Raajeshh completely changed my business trajectory. After implementing his suggestions, I saw incredible growth within just 3 months!",
+    },
+    {
+      name: "Priya Sharma",
+      location: "Delhi",
+      rating: 5,
+      text: "I was skeptical at first, but the name correction Raajeshh suggested brought such positive energy into my life. My relationships improved and new opportunities started flowing in.",
+    },
+    {
+      name: "Raj Malhotra",
+      location: "Bangalore",
+      rating: 5,
+      text: "The personalized yantra that Upadesha created for me has been a powerful addition to my home. I feel more centered, focused, and my financial situation has improved dramatically.",
+    },
+    {
+      name: "Ananya Patel",
+      location: "Ahmedabad",
+      rating: 5,
+      text: "After struggling with health issues for years, the remedies suggested by Raajeshh made a noticeable difference. I'm sleeping better and my energy levels have increased.",
+    },
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);

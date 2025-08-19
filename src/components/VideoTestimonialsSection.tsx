@@ -25,7 +25,7 @@ const VideoTestimonialsSection = () => {
             Real Experiences from Life-Changing Consultations
           </h2>
           <p className="text-blue-700 max-w-2xl mx-auto">
-            Hear what others discovered through their numbers
+            Hear what others discovered through Upadesha's Consultation
           </p>
         </div>
 

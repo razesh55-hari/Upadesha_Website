@@ -37,7 +37,7 @@ const Navbar = () => {
           <NavLink href="#contact">Contact</NavLink>
         </div>
         <a 
-          href="#consult" 
+          href="#Consult" 
           className="rounded-full bg-gradient-to-r from-indigo-600 to-blue-500 hover:from-indigo-700 hover:to-blue-600 px-5 py-2 text-sm font-medium text-white shadow transition-all hover:scale-105"
         >
           Consult Now

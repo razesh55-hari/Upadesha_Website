@@ -4,15 +4,15 @@ import { CircleDot, User, Users } from 'lucide-react';
 const WhyUpadeshaSection = () => {
   const reasons = [
     {
-      title: "Rooted in Vedic Science",
-      description: "Our approach combines ancient Vedic wisdom with modern numerical analysis.",
+      title: "Rooted with Vedic and Modern Science",
+      description: "Our approach combines ancient Vedic wisdom with Modern Advance analysis.",
       icon: <CircleDot className="w-8 h-8 text-indigo-600" />,
       count: "5,000+",
-      label: "Years of Wisdom",
+      label: "Year of Wisdom",
     },
     {
       title: "1-on-1 Guidance",
-      description: "Personal consultations with Raajeshh A Keshri for tailored solutions.",
+      description: "Personal consultations with Razesh Keshari for tailored solutions.",
       icon: <User className="w-8 h-8 text-indigo-600" />,
       count: "100%",
       label: "Personal Attention",
@@ -21,7 +21,7 @@ const WhyUpadeshaSection = () => {
       title: "Lives Transformed",
       description: "Join our growing community of individuals experiencing profound life changes.",
       icon: <Users className="w-8 h-8 text-indigo-600" />,
-      count: "1,000+",
+      count: "1,076+",
       label: "Success Stories",
     },
   ];
