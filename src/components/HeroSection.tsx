@@ -56,7 +56,7 @@ const HeroSection = () => {
           </div>
           
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight text-white drop-shadow-2xl">
-            Discover Yourself With Upadesha
+            Discover Yourself With Sri Hari
           </h1>
           
           <p className="text-lg md:text-xl text-blue-100 mb-6 drop-shadow-lg">
